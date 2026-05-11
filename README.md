@@ -151,15 +151,39 @@ spec:
 
 Ответ:
 Задание 1.
-Скриншот выполнения команды `kubectl get pods` и локальному подключению к `Pod` с помощью `kubectl port-forward`.
-![kubectl_hello.jpg](https://github.com/OshchepkovDP/K8S-Basic-Objects/blob/main/img/kubectl_hello.jpg)
-Ссылка на манифест `hello-world-pod.yaml` для создания `Pod` с именем `hello-world` и  развёртывания контейнера `gcr.io/kubernetes-e2e-test-images/echoserver:2.2`
-[hello-world-pod.yaml](https://github.com/OshchepkovDP/K8S-Basic-Objects/blob/main/hello-world-pod.yaml)
+
+Скриншот получения доступа к приложению внутри кластера.
+![curl_nginx_multitool.jpg](https://github.com/OshchepkovDP/K8S-Basic-Objects/blob/main/img/kubectl_hello.jpg)
+
+Скриншот получения доступа к приложению снаружи через `nodeport`.
+![curl_nodeport.jpg](https://github.com/OshchepkovDP/Networking-in-Kubernetes/blob/main/img/curl_nodeport.jpg)
+
+Ссылка на манифест `deployment-multi-container.yaml` для развёртывания приложения из двух контейнеров `(nginx и multitool)`
+[deployment-multi-container.yaml](https://github.com/OshchepkovDP/Networking-in-Kubernetes/blob/main/deployment-multi-container.yaml)
+
+Ссылка на манифест `service-clusterip.yaml` для обеспечения доступа к приложению внутри кластера
+[service-clusterip.yaml](https://github.com/OshchepkovDP/Networking-in-Kubernetes/blob/main/service-clusterip.yaml)
+
+Ссылка на манифест `service-nodeport.yaml` для обеспечения доступа к приложению снаружи через `nodeport`
+[service-nodeport.yaml](https://github.com/OshchepkovDP/Networking-in-Kubernetes/blob/main/service-nodeport.yaml)
+
 
 Задание 2.
-Скриншот выполнения команды `kubectl get pods` и локальному подключению к `Pod` с помощью `kubectl port-forward`
-![kubectl_netology_web.jpg](https://github.com/OshchepkovDP/K8S-Basic-Objects/blob/main/img/kubectl_netology_web.jpg)
-Ссылка на манифест `netology-web` для создания`Pod` с именем `netology-web` и развёртывания контейнера `image — gcr.io/kubernetes-e2e-test-images/echoserver:2.2`
-[netology-web-pod.yaml](https://github.com/OshchepkovDP/K8S-Basic-Objects/blob/main/netology-web-pod.yaml)
-Ссылка на манифест для создания `Service` с именем `netology-svc`
-[netology-service.yaml](https://github.com/OshchepkovDP/K8S-Basic-Objects/blob/main/netology-service.yaml)
+
+Скриншот доступности приложение через `Ingress`
+![curl_ingress.jpg](https://github.com/OshchepkovDP/Networking-in-Kubernetes/blob/main/img/curl_ingress.jpg)
+
+Ссылка на манифест `deployment-frontend.yaml` для создания приложения `frontend`
+[deployment-frontend.yaml](https://github.com/OshchepkovDP/Networking-in-Kubernetes/blob/main/deployment-frontend.yaml)
+
+Ссылка на манифест `deployment-backend.yaml` для создания приложения `backend`
+[deployment-backend.yaml](https://github.com/OshchepkovDP/Networking-in-Kubernetes/blob/main/deployment-backend.yaml)
+
+Ссылка на манифест `service-frontend.yaml` для создания сервиса `frontend` 
+[service-frontend.yaml](https://github.com/OshchepkovDP/Networking-in-Kubernetes/blob/main/service-frontend.yaml)
+
+Ссылка на манифест `service-backend.yaml` для создания сервиса `backend` 
+[service-backend.yaml](https://github.com/OshchepkovDP/Networking-in-Kubernetes/blob/main/service-backend.yaml)
+
+Ссылка на манифест `ingress.yaml` для создания ресурса `ingress` для предоставления доступа сервисам внутри кластера.
+[ingress.yaml](https://github.com/OshchepkovDP/Networking-in-Kubernetes/blob/main/ingress.yaml)
